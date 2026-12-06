@@ -125,7 +125,7 @@ export function BotanicalRegistryView({
             <label className="relative block w-full max-w-md">
               <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-500" />
               <input
-                type="search"
+                type="text"
                 value={query}
                 onChange={(event) => setQuery(event.target.value)}
                 placeholder="Search tag ID, species, custodian or campus…"
